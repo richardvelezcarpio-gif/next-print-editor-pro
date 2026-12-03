@@ -1,0 +1,170 @@
+/* ==========================================================
+   NextPrint Editor Pro
+   Global UI Variables
+   Sprint 5.5A — CSS Professional Refactor
+========================================================== */
+
+:root {
+  /* ========================================================
+     BRAND COLORS
+  ======================================================== */
+
+  --np-primary: #2563eb;
+  --np-primary-hover: #1d4ed8;
+  --np-primary-soft: rgba(37, 99, 235, 0.12);
+  --np-primary-border: rgba(37, 99, 235, 0.34);
+
+  --np-accent: #38bdf8;
+  --np-accent-soft: rgba(56, 189, 248, 0.14);
+
+  --np-purple: #7c3aed;
+
+  /* ========================================================
+     DARK INTERFACE
+  ======================================================== */
+
+  --np-dark-950: #020617;
+  --np-dark-900: #0f172a;
+  --np-dark-850: #111827;
+  --np-dark-800: #1e293b;
+  --np-dark-700: #334155;
+
+  /* ========================================================
+     LIGHT INTERFACE
+  ======================================================== */
+
+  --np-white: #ffffff;
+  --np-light-50: #f8fafc;
+  --np-light-100: #f1f5f9;
+  --np-light-200: #e2e8f0;
+  --np-light-300: #cbd5e1;
+
+  /* ========================================================
+     TEXT
+  ======================================================== */
+
+  --np-text-dark: #0f172a;
+  --np-text-primary: #e5e7eb;
+  --np-text-secondary: #cbd5e1;
+  --np-text-muted: #94a3b8;
+  --np-text-subtle: #64748b;
+
+  /* ========================================================
+     BORDERS
+  ======================================================== */
+
+  --np-border-dark: rgba(148, 163, 184, 0.16);
+  --np-border-medium: rgba(148, 163, 184, 0.24);
+  --np-border-strong: rgba(148, 163, 184, 0.42);
+
+  --np-border-light: #e5e7eb;
+  --np-border-input: #dbe3ef;
+
+  /* ========================================================
+     STATUS COLORS
+  ======================================================== */
+
+  --np-success: #16a34a;
+  --np-warning: #facc15;
+  --np-danger: #dc2626;
+  --np-danger-soft: #fff1f2;
+
+  /* ========================================================
+     BORDER RADIUS
+  ======================================================== */
+
+  --np-radius-xs: 6px;
+  --np-radius-sm: 8px;
+  --np-radius-md: 10px;
+  --np-radius-lg: 12px;
+  --np-radius-xl: 14px;
+  --np-radius-2xl: 16px;
+  --np-radius-3xl: 18px;
+  --np-radius-round: 999px;
+
+  /* ========================================================
+     SPACING
+  ======================================================== */
+
+  --np-space-1: 4px;
+  --np-space-2: 6px;
+  --np-space-3: 8px;
+  --np-space-4: 10px;
+  --np-space-5: 12px;
+  --np-space-6: 14px;
+  --np-space-7: 16px;
+  --np-space-8: 18px;
+  --np-space-9: 20px;
+  --np-space-10: 24px;
+
+  /* ========================================================
+     CONTROL SIZES
+  ======================================================== */
+
+  --np-control-xs: 26px;
+  --np-control-sm: 28px;
+  --np-control-md: 34px;
+  --np-control-lg: 38px;
+  --np-control-xl: 40px;
+
+  /* ========================================================
+     TYPOGRAPHY
+  ======================================================== */
+
+  --np-font-xs: 10px;
+  --np-font-sm: 11px;
+  --np-font-md: 12px;
+  --np-font-base: 13px;
+  --np-font-lg: 14px;
+  --np-font-xl: 16px;
+  --np-font-title: 17px;
+
+  --np-weight-medium: 600;
+  --np-weight-bold: 700;
+  --np-weight-extra-bold: 800;
+  --np-weight-black: 900;
+
+  /* ========================================================
+     SHADOWS
+  ======================================================== */
+
+  --np-shadow-xs: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --np-shadow-sm: 0 8px 20px rgba(15, 23, 42, 0.08);
+  --np-shadow-md: 0 18px 40px rgba(15, 23, 42, 0.14);
+  --np-shadow-lg: 0 24px 60px rgba(15, 23, 42, 0.22);
+  --np-shadow-panel: 0 20px 45px rgba(2, 6, 23, 0.24);
+
+  /* ========================================================
+     TRANSITIONS
+  ======================================================== */
+
+  --np-transition-fast: 120ms ease;
+  --np-transition: 160ms ease;
+  --np-transition-slow: 200ms ease;
+
+  --np-camera-transition:
+    160ms cubic-bezier(0.2, 0.78, 0.22, 1);
+
+  /* ========================================================
+     Z-INDEX SYSTEM
+  ======================================================== */
+
+  --np-z-base: 1;
+  --np-z-canvas: 10;
+  --np-z-panel: 20;
+  --np-z-toolbar: 35;
+  --np-z-header: 40;
+  --np-z-ruler: 45;
+  --np-z-overlay: 60;
+  --np-z-workspace-header: 70;
+  --np-z-minimap: 80;
+
+  /* ========================================================
+     SCROLLBARS
+  ======================================================== */
+
+  --np-scrollbar-size: 7px;
+  --np-scrollbar-track: transparent;
+  --np-scrollbar-thumb: rgba(100, 116, 139, 0.52);
+  --np-scrollbar-thumb-hover: rgba(100, 116, 139, 0.78);
+}

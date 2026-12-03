@@ -1,0 +1,227 @@
+/* ======================================================
+   NEXTPRINT UI DESIGN SYSTEM
+====================================================== */
+
+:root {
+
+  /* Colors */
+
+  --np-primary:#2563eb;
+  --np-primary-hover:#1d4ed8;
+
+  --np-success:#16a34a;
+  --np-danger:#dc2626;
+  --np-warning:#f59e0b;
+
+  --np-bg:#0f172a;
+  --np-surface:#111827;
+  --np-surface-2:#1e293b;
+
+  --np-border:rgba(148,163,184,.18);
+
+  --np-text:#f8fafc;
+  --np-text-muted:#94a3b8;
+
+  /* Radius */
+
+  --np-radius-sm:8px;
+  --np-radius-md:12px;
+  --np-radius-lg:16px;
+  --np-radius-xl:20px;
+
+  /* Shadow */
+
+  --np-shadow-sm:
+      0 2px 8px rgba(0,0,0,.18);
+
+  --np-shadow-md:
+      0 12px 30px rgba(0,0,0,.28);
+
+  --np-shadow-lg:
+      0 24px 60px rgba(0,0,0,.42);
+
+  /* Transition */
+
+  --np-transition:
+      .18s ease;
+}
+
+/* ======================================
+   BUTTON
+====================================== */
+
+.np-button{
+
+  border:none;
+
+  outline:none;
+
+  cursor:pointer;
+
+  display:inline-flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  gap:8px;
+
+  font-weight:600;
+
+  transition:all var(--np-transition);
+
+  border-radius:var(--np-radius-md);
+
+}
+
+/* Sizes */
+
+.np-button-sm{
+
+  height:34px;
+
+  padding:0 14px;
+
+  font-size:13px;
+
+}
+
+.np-button-md{
+
+  height:40px;
+
+  padding:0 18px;
+
+  font-size:14px;
+
+}
+
+.np-button-lg{
+
+  height:46px;
+
+  padding:0 22px;
+
+  font-size:15px;
+
+}
+
+/* Primary */
+
+.np-button-primary{
+
+  background:linear-gradient(
+      135deg,
+      #2563eb,
+      #4f46e5);
+
+  color:white;
+
+  box-shadow:var(--np-shadow-sm);
+
+}
+
+/* Secondary */
+
+.np-button-secondary{
+
+  background:#1e293b;
+
+  color:white;
+
+  border:1px solid var(--np-border);
+
+}
+
+/* Ghost */
+
+.np-button-ghost{
+
+  background:transparent;
+
+  color:white;
+
+}
+
+/* Hover */
+
+.np-button:hover{
+
+  transform:translateY(-1px);
+
+  box-shadow:var(--np-shadow-md);
+
+}
+
+.np-button:active{
+
+  transform:scale(.98);
+
+}
+
+.np-button:disabled{
+
+  opacity:.45;
+
+  cursor:not-allowed;
+
+}
+/* ======================================================
+   ICON BUTTON
+====================================================== */
+
+.np-icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  border: 1px solid var(--np-border);
+
+  background: var(--np-surface);
+
+  color: var(--np-text);
+
+  cursor: pointer;
+
+  transition: all var(--np-transition);
+
+  border-radius: var(--np-radius-md);
+}
+
+.np-icon-button-sm {
+  height: 34px;
+  padding: 0 10px;
+}
+
+.np-icon-button-md {
+  height: 40px;
+  padding: 0 14px;
+}
+
+.np-icon-button-lg {
+  height: 46px;
+  padding: 0 18px;
+}
+
+.np-icon-button:hover {
+  background: var(--np-surface-2);
+  transform: translateY(-1px);
+  box-shadow: var(--np-shadow-sm);
+}
+
+.np-icon-button.is-active {
+  background: white;
+  color: #0f172a;
+}
+
+.np-icon-button-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.np-icon-button-label {
+  font-size: 13px;
+  font-weight: 600;
+}

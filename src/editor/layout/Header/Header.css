@@ -1,0 +1,340 @@
+/* ===========================
+   NextPrint Editor Pro
+   Premium Header V2
+=========================== */
+
+.np-header {
+  height: 60px;
+  background: linear-gradient(180deg, #101826 0%, #0b1220 100%);
+  border-bottom: 1px solid #243244;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 18px;
+  color: #fff;
+
+  user-select: none;
+  position: relative;
+  z-index: 100;
+}
+
+/* ================= LEFT ================= */
+
+.np-header-left {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex: 1;
+  min-width: 0;
+}
+
+.np-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.np-brand-mark {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  color: white;
+
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+
+  box-shadow:
+    0 0 18px rgba(37,99,235,.25),
+    inset 0 1px 1px rgba(255,255,255,.15);
+}
+
+.np-brand-info{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.np-brand-title{
+    font-size:15px;
+    font-weight:700;
+    line-height:1;
+}
+
+.np-brand-version{
+    margin-top:4px;
+    font-size:11px;
+    color:#8ea0b8;
+}
+
+/* ================= MENU ================= */
+
+.np-header-menu{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.np-header-menu button{
+
+    height:34px;
+
+    padding:0 14px;
+
+    border-radius:9px;
+
+    border:1px solid #2a394d;
+
+    background:#172131;
+
+    color:#e7edf7;
+
+    font-size:13px;
+
+    cursor:pointer;
+
+    transition:.20s;
+
+}
+
+.np-header-menu button:hover{
+
+    background:#223146;
+
+    border-color:#3b82f6;
+
+}
+
+/* ================= CENTER ================= */
+
+.np-header-center{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.np-project{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.np-project-name{
+
+    font-size:13px;
+
+    color:#dbe6f5;
+
+    font-weight:600;
+
+}
+
+.np-saved-status{
+
+    background:#123723;
+
+    border:1px solid #1d8a4d;
+
+    color:#4ade80;
+
+    border-radius:999px;
+
+    padding:6px 12px;
+
+    font-size:12px;
+
+    font-weight:600;
+
+}
+
+.np-history{
+
+    display:flex;
+
+    gap:8px;
+
+}
+
+.np-history button,
+
+.np-zoom button,
+
+.np-header-right button{
+
+    height:34px;
+
+    border-radius:9px;
+
+    border:1px solid #2a394d;
+
+    background:#172131;
+
+    color:white;
+
+    padding:0 14px;
+
+    cursor:pointer;
+
+    transition:.20s;
+
+}
+
+.np-history button:hover,
+
+.np-zoom button:hover,
+
+.np-header-right button:hover{
+
+    background:#223146;
+
+    border-color:#3b82f6;
+
+}
+
+.np-zoom{
+
+    display:flex;
+
+    gap:8px;
+
+}
+
+/* ================= RIGHT ================= */
+
+.np-header-right{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.np-secondary-btn{
+
+    background:#172131 !important;
+
+}
+
+.np-primary-btn{
+
+    border:none !important;
+
+    background:linear-gradient(135deg,#2563eb,#7c3aed)!important;
+
+    box-shadow:0 10px 20px rgba(37,99,235,.25);
+
+    font-weight:600;
+
+}
+
+.np-primary-btn:hover{
+
+    filter:brightness(1.05);
+
+}
+
+.np-user{
+
+    display:flex;
+
+    align-items:center;
+
+    margin-left:4px;
+
+}
+
+.np-avatar{
+
+    width:36px;
+
+    height:36px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#334155,#1e293b);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    border:1px solid #344155;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1400px){
+
+    .np-brand-version{
+
+        display:none;
+
+    }
+
+}
+
+@media(max-width:1200px){
+
+    .np-header-menu{
+
+        display:none;
+
+    }
+
+}
+
+@media(max-width:950px){
+
+    .np-project{
+
+        display:none;
+
+    }
+
+}
+
+@media(max-width:760px){
+
+    .np-history,
+    .np-zoom{
+
+        display:none;
+
+    }
+
+}
